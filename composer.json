@@ -1,0 +1,15 @@
+{
+    "name": "thomas.m/symfoclone",
+    "autoload": {
+        "psr-4": {
+            "ThomasM\\Symfoclone\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Thomas",
+            "email": "thomasmarchand63@gmail.com"
+        }
+    ],
+    "require": {}
+}
